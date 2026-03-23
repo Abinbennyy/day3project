@@ -1,0 +1,22 @@
+<div class="container d-flex justify-content-evenly">
+    <div class="row pt-5 pb-5 g-5">
+  @for (item of products; track item.id) {
+    
+        
+            <div class="col-4">
+
+
+        <div class="card h-100" >
+            <img src="{{item.image}}" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">{{item.title}}</h5>
+              <p class="card-text">{{item.description}}</p>
+              <a href="#" class="btn btn-primary mt-auto">Go somewhere</a>
+            </div>
+          </div>
+          
+        
+    </div>
+    } @empty {
+    <li>There are no items.</li>
+    }
